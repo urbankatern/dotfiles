@@ -352,3 +352,7 @@ hl.window_rule({
 
 -- HyprMod managed settings
 require("hyprland-gui")
+
+-- DMS Include Configs
+require("dms.binds")
+require("dms.binds-user")

@@ -122,3 +122,7 @@ hl.unbind("SUPER + mouse:273")
 hl.bind("SUPER + mouse:273", hl.dsp.window.resize(), {
     mouse = true,
 })
+hl.bind("SUPER + SHIFT + Q", hl.dsp.exec_cmd("dms ipc call fullscreenPowerMenu toggle"))
+
+-- Autostart
+hl.exec_cmd("dms run")
